@@ -1,0 +1,11 @@
+# Example layout only — never referenced by the scripts
+/dev-data
+
+# uv-managed virtual environment
+/.venv
+
+# riffy backups produced by `--apply --backup`
+*.bak
+
+# transient test fixtures
+/.tmp-test

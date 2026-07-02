@@ -1,0 +1,11 @@
+# Site -> GPS coordinate mapping (file-driven).
+#
+# Format:  site,latitude,longitude   (decimal degrees, WGS84)
+#   - `site` must exactly match a directory name in your data tree
+#     (e.g. .../<project>/<site>/<date-range>/Data/*.wav).
+#   - Blank lines and lines starting with `#` are ignored.
+#   - Copy this file to `sites.csv` and fill in YOUR real coordinates.
+#
+# These are placeholder rows — replace them.
+site_alpha,12.3450,-45.6780
+site_bravo,12.3510,-45.6832
