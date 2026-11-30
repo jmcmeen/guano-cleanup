@@ -43,7 +43,7 @@ help: ## Show this help
 	@echo
 	@echo "Vars: DATA_DIR=<data root>  SITES=<mapping csv, default $(SITES)>"
 
-setup: ## Create the uv venv and install pinned dependencies (riffy==0.3.1)
+setup: ## Create the uv venv and install pinned dependencies (riffy==0.4.0)
 	uv venv --clear $(VENV)
 	uv pip install --python $(PYTHON) -r requirements.txt
 	@echo "Setup complete. riffy: $$($(PYTHON) -c 'import riffy; print(riffy.__version__)' 2>/dev/null || echo 'not found')"
