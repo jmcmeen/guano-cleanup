@@ -3,7 +3,7 @@
 Batch-correct the **GPS coordinates in the GUANO metadata** of Wildlife
 Acoustics WAV recordings, driven by a simple site → coordinate mapping file.
 
-Built on [**riffy**](https://github.com/jmcmeen/riffy) (pinned to `v0.3.1`), a
+Built on [**riffy**](https://github.com/jmcmeen/riffy) (pinned to `v0.4.0`), a
 pure-Python RIFF/WAV metadata library. It corrects the canonical **GUANO**
 field, and — with `--wamd` — the legacy **WAMD** copy that older Wildlife
 Acoustics recordings also carry.
@@ -46,10 +46,10 @@ write `Loc Position = "<lat> <lon>"` into the GUANO chunk via riffy.
 
 ## Setup
 
-Requires [`uv`](https://docs.astral.sh/uv/) and Python ≥ 3.10.
+Requires [`uv`](https://docs.astral.sh/uv/) and Python ≥ 3.11 (riffy 0.4 needs it).
 
 ```bash
-make setup      # creates .venv and installs riffy==0.3.1
+make setup      # creates .venv and installs riffy==0.4.0
 ```
 
 ---
@@ -175,5 +175,5 @@ tests/
   test_update_gps.sh# end-to-end test harness
 sites.example.csv   # copy to sites.csv and edit
 Makefile            # uv-based aliases (setup / dry-run / apply / verify / test)
-requirements.txt    # riffy==0.3.1
+requirements.txt    # riffy==0.4.0
 ```
